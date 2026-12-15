@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+
+         /* Class selectors */
+        .red {
+            color: white;
+            background-color: red;
+        }
+
+        /* id selectors */
+        #green {
+            color: white;
+            background-color: green;
+           
+        }
+
+        /* Child selectors */
+        div > p{
+            color: aqua;
+            background-color: blueviolet;
+        }
+
+        /* Descendant selectors */
+        div p{
+            color: aqua;
+            background-color: blueviolet;
+        }
+
+        /* Universal selectors */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Pseudo selectors */
+        a:visited{
+            color: chartreuse;
+        }
+
+        a:link{
+            color:crimson;
+        }
+        a:active{
+            background-color: black;
+        }
+        a:hover{
+            background-color: aqua;
+        }
+        p:first-child{
+            background-color: blueviolet;
+        }
+
+    </style>
+</head>
+<body>
+    <main class="one">
+        <p>i am first</p>
+        <p>i am second</p>
+    </main>
+
+    <div class="red">i am div
+        <article>
+             <p>i am para inside div</p>
+        </div>
+    </article>
+
+
+    <div id="green">
+        i am another div
+    </div>
+
+    <a href="http://www.github.com">github</a>
+     
+
+</body>
+</html>

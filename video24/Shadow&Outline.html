@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Shadows and Outlines</title>
+    <style>
+      .box {
+        border: 2px solid black;
+        padding: 54px;
+        /* outline: 10px solid black ; */
+        border: 10px solid green;
+        /* box-shadow: h-offset v-offset blur spread color inset  */
+        box-shadow: 5px 15px 5px #a2ff00;
+      }
+      .text-element {
+        /* text-shadow: h-offset v-offset blur color; */
+        text-shadow: 10px 25px 4px #d400ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">I am a box</div>
+
+    <p class="text-element">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto,
+      atque. Modi voluptatibus necessitatibus architecto quidem sit maiores, ad
+      nesciunt et odit esse. Possimus, ipsam et molestiae eius quae nisi
+      quisquam maiores fugiat aut fuga!
+    </p>
+  </body>
+</html>
